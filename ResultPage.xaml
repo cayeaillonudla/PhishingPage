@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="CyberSafeEdu.Views.ResultPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Resultado">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+
+            <Label x:Name="ScoreLabel"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Label x:Name="LevelLabel"
+                   FontSize="18"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Label x:Name="AdviceLabel"
+                   FontSize="16"
+                   HorizontalTextAlignment="Start" />
+
+            <Button Text="Volver al Quiz"
+                    Margin="0,20,0,0"
+                    Clicked="OnBackToQuizClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

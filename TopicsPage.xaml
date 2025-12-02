@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="CyberSafeEdu.Views.TopicsPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Temas de seguridad">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Label Text="Temas de ciberseguridad"
+                   FontSize="24"
+                   FontAttributes="Bold" />
+
+            <!-- Contraseñas seguras -->
+            <Frame Padding="15" BorderColor="Gray" CornerRadius="12">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Contraseñas seguras" FontSize="20" FontAttributes="Bold" />
+                    <Label Text="• Usa contraseñas largas (12 caracteres o más).
+• Combina mayúsculas, minúsculas, números y símbolos.
+• Evita usar la misma contraseña en varios servicios.
+• No utilices datos obvios como fecha de nacimiento o nombre de la mascota."
+                           FontSize="15" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Phishing -->
+            <Frame Padding="15" BorderColor="Gray" CornerRadius="12">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Phishing" FontSize="20" FontAttributes="Bold" />
+                    <Label Text="• Desconfía de correos que piden datos personales o contraseñas.
+• Revisa cuidadosamente la dirección del remitente.
+• No hagas clic en enlaces sospechosos.
+• Verifica siempre desde el portal oficial de la universidad o del servicio."
+                           FontSize="15" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Redes sociales -->
+            <Frame Padding="15" BorderColor="Gray" CornerRadius="12">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="Uso responsable de redes sociales" FontSize="20" FontAttributes="Bold" />
+                    <Label Text="• Configura la privacidad de tus perfiles.
+• No compartas información sensible (ubicación exacta, documentos, credenciales).
+• Ten cuidado con los perfiles falsos.
+• Revisa los permisos que das a aplicaciones conectadas."
+                           FontSize="15" />
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

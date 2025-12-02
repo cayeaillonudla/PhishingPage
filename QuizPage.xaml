@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="CyberSafeEdu.Views.QuizPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Quiz">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="24">
+
+            <Label Text="Quiz de seguridad digital"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <!-- Pregunta 1 -->
+            <Frame Padding="15" BorderColor="Gray" CornerRadius="12">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="1. ¿Cuál de las siguientes es una buena práctica para crear una contraseña segura?"
+                           FontSize="16"
+                           FontAttributes="Bold" />
+
+                    <RadioButton x:Name="Q1Option1"
+                                 GroupName="Q1"
+                                 Content="Usar una contraseña larga y única con letras, números y símbolos." />
+
+                    <RadioButton x:Name="Q1Option2"
+                                 GroupName="Q1"
+                                 Content="Usar '123456' para recordarla fácilmente." />
+
+                    <RadioButton x:Name="Q1Option3"
+                                 GroupName="Q1"
+                                 Content="Usar la misma contraseña en todas las cuentas." />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Pregunta 2 -->
+            <Frame Padding="15" BorderColor="Gray" CornerRadius="12">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="2. Recibes un correo que te pide tu usuario y contraseña del sistema académico. ¿Qué deberías hacer?"
+                           FontSize="16"
+                           FontAttributes="Bold" />
+
+                    <RadioButton x:Name="Q2Option1"
+                                 GroupName="Q2"
+                                 Content="Responder con mis datos si el logo se ve igual al de la universidad." />
+
+                    <RadioButton x:Name="Q2Option2"
+                                 GroupName="Q2"
+                                 Content="Ignorar el correo y nunca volver a entrar al sistema." />
+
+                    <RadioButton x:Name="Q2Option3"
+                                 GroupName="Q2"
+                                 Content="Verificar en la página oficial o soporte de la universidad antes de hacer algo." />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Pregunta 3 -->
+            <Frame Padding="15" BorderColor="Gray" CornerRadius="12">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="3. ¿Qué es recomendable respecto al uso de redes Wi-Fi públicas?"
+                           FontSize="16"
+                           FontAttributes="Bold" />
+
+                    <RadioButton x:Name="Q3Option1"
+                                 GroupName="Q3"
+                                 Content="Usarlas para acceder al banco y cambiar contraseñas." />
+
+                    <RadioButton x:Name="Q3Option2"
+                                 GroupName="Q3"
+                                 Content="Evitar introducir datos sensibles y, si es posible, usar una VPN." />
+
+                    <RadioButton x:Name="Q3Option3"
+                                 GroupName="Q3"
+                                 Content="Compartir la red con cualquiera para que todos se conecten." />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button Text="Calcular resultado"
+                    FontAttributes="Bold"
+                    Clicked="OnCalculateResultClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

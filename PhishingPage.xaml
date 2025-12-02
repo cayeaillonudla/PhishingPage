@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="CyberSafeEdu.Views.PhishingPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Simulación de phishing">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+
+            <Label Text="Simulación de correo sospechoso"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Frame Padding="15" BorderColor="Gray" CornerRadius="12">
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="De: soporte.udla.seguridad@gmail.com" FontAttributes="Bold" />
+                    <Label Text="Asunto: URGENTE: Verifica tu cuenta ahora" FontAttributes="Bold" />
+                    <BoxView HeightRequest="1"
+                             BackgroundColor="Gray"
+                             Opacity="0.4"
+                             Margin="0,8,0,8" />
+                    <Label Text="Estimado estudiante,
+
+Hemos detectado actividad inusual en tu cuenta universitaria. 
+Para evitar el cierre definitivo, por favor haz clic en el siguiente enlace 
+e ingresa tu usuario y contraseña de la UDLA:
+
+http://udla-verificacion-segura.com
+
+Si no realizas esta verificación en las próximas 2 horas, tu cuenta será desactivada.
+
+Atentamente,
+Soporte de Seguridad UDLA"
+                           FontSize="14" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <Label Text="¿Consideras que este correo es seguro o puede ser phishing?"
+                   FontSize="16"
+                   FontAttributes="Bold" />
+
+            <HorizontalStackLayout Spacing="20">
+                <Button Text="Es seguro"
+                        Clicked="OnSafeClicked" />
+                <Button Text="Es phishing"
+                        Clicked="OnPhishingClicked" />
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
